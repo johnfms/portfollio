@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>John Fawzy Massaoud — Embedded Systems &amp; Communications Engineer</title>
+<meta name="description" content="Portfolio of John Fawzy Massaoud Said — Communication and Computer Engineering student specializing in embedded systems, firmware, and IoT.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Signal rail: scroll-position indicator styled as a trace with a traveling pulse -->
+<nav class="rail" aria-label="Section navigation">
+  <div class="rail__line"></div>
+  <div class="rail__pulse" id="railPulse" aria-hidden="true"></div>
+  <ul class="rail__nodes" id="railNodes">
+    <li><a href="#overview" data-label="Overview" class="rail__node is-active"></a></li>
+    <li><a href="#experience" data-label="Experience" class="rail__node"></a></li>
+    <li><a href="#projects" data-label="Projects" class="rail__node"></a></li>
+    <li><a href="#skills" data-label="Skills" class="rail__node"></a></li>
+    <li><a href="#certifications" data-label="Certifications" class="rail__node"></a></li>
+    <li><a href="#contact" data-label="Contact" class="rail__node"></a></li>
+  </ul>
+</nav>
+
+<header class="topbar">
+  <a href="#overview" class="topbar__mark">JFM<span>·</span>01</a>
+  <nav class="topbar__nav" aria-label="Primary">
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="topbar__cv" href="assets/John_Fawzy_CV.pdf" download="John_Fawzy_Massaoud_CV.pdf">CV ↓</a>
+</header>
+
+<main>
+
+  <!-- HERO — styled as a component datasheet cover -->
+  <section id="overview" class="hero reveal">
+    <div class="hero__inner">
+      <p class="eyebrow">Communication &amp; Computer Engineering · Benha University</p>
+      <h1 class="hero__title">John Fawzy<br>Massaoud Said</h1>
+      <p class="hero__role">Embedded Systems &amp; Communications Engineer <span class="dot">—</span> in training, in practice</p>
+      <p class="hero__desc">I build the layer between hardware and behavior: firmware that reads sensors,
+        makes decisions, and talks over UART, SPI, and I2C. Five embedded projects, two internships
+        inside real R&amp;D environments, and a habit of finishing what I design.</p>
+      <div class="hero__actions">
+        <a href="#contact" class="btn btn--primary">Contact me</a>
+        <a href="assets/John_Fawzy_CV.pdf" download="John_Fawzy_Massaoud_CV.pdf" class="btn btn--ghost">Download CV ↓</a>
+      </div>
+      <div class="hero__meta">
+        <a href="mailto:engjohnfms@gmail.com">engjohnfms@gmail.com</a>
+        <a href="tel:+201275803190">+20 127 580 3190</a>
+        <a href="https://linkedin.com/in/johnfms" target="_blank" rel="noopener">linkedin.com/in/johnfms</a>
+        <a href="https://github.com/johnfms" target="_blank" rel="noopener">github.com/johnfms</a>
+      </div>
+    </div>
+
+    <aside class="specsheet" aria-label="Quick facts">
+      <div class="specsheet__head">
+        <span>SPEC&nbsp;SHEET</span>
+        <span class="specsheet__id">REV. 2026-08</span>
+      </div>
+      <dl class="specsheet__rows">
+        <div class="specsheet__row"><dt>GPA</dt><dd>3.62 / 4.0</dd></div>
+        <div class="specsheet__row"><dt>RANK</dt><dd>3rd · CCEP</dd></div>
+        <div class="specsheet__row"><dt>PROGRAM</dt><dd>2022 → 2027</dd></div>
+        <div class="specsheet__row"><dt>PROJECTS</dt><dd>5+ embedded</dd></div>
+        <div class="specsheet__row"><dt>INTERNSHIPS</dt><dd>3 completed</dd></div>
+        <div class="specsheet__row"><dt>AWARDS</dt><dd>1st · AVR, 2nd · C</dd></div>
+        <div class="specsheet__row"><dt>LANGUAGES</dt><dd>AR native · EN B2</dd></div>
+      </dl>
+    </aside>
+  </section>
+
+  <!-- EXPERIENCE — real chronology, so dated markers are earned -->
+  <section id="experience" class="section reveal">
+    <div class="section__head">
+      <p class="eyebrow">Timeline</p>
+      <h2>Experience</h2>
+    </div>
+
+    <ol class="timeline">
+      <li class="timeline__item">
+        <div class="timeline__date">Aug — Sep 2025</div>
+        <div class="timeline__body">
+          <h3>Embedded Technology R&amp;D Intern</h3>
+          <p class="timeline__org">ElAraby Group</p>
+          <p>Trained in firmware development on the Renesas RL78 inside an industrial R&amp;D team, working
+            on real commercial projects. Implemented MCAL and HAL layers for peripheral drivers, sharpening
+            low-level C and hardware-software integration.</p>
+        </div>
+      </li>
+      <li class="timeline__item">
+        <div class="timeline__date">Jun — Jul 2025</div>
+        <div class="timeline__body">
+          <h3>Internet of Things Applications</h3>
+          <p class="timeline__org">NTI · 120 hours · Grade 91.5%</p>
+          <p>Built IoT systems on ESP32 with Python and MQTT, simulated networks in Cisco Packet Tracer,
+            and connected devices to the Master of Things cloud platform to study end-to-end
+            communication architecture.</p>
+        </div>
+      </li>
+      <li class="timeline__item">
+        <div class="timeline__date">Jul — Sep 2024</div>
+        <div class="timeline__body">
+          <h3>Embedded Software Engineer</h3>
+          <p class="timeline__org">Telecom Egypt · 120-hour internship</p>
+          <p>Mastered embedded C, AVR microcontrollers, RTOS concepts, and communication protocols.
+            Designed and shipped three working prototypes: a Smart Door, a Smart Nursery, and an
+            early ADAS system.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- PROJECTS — component-card grid with pin-row hardware tags -->
+  <section id="projects" class="section reveal">
+    <div class="section__head">
+      <p class="eyebrow">Built &amp; tested</p>
+      <h2>Projects</h2>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <div class="card__head">
+          <h3>ADAS System</h3>
+          <span class="card__tag">Safety</span>
+        </div>
+        <p>Adaptive Cruise Control, Lane Departure Warning, Automated Emergency Braking, and Lane
+          Keeping Support working together on one ATmega32 platform to model driver-assist behavior.</p>
+        <ul class="pins">
+          <li>ATMEGA32</li><li>DC motors</li><li>Motor driver</li><li>Ultrasonic</li><li>IR sensors</li><li>LCD</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="card__head">
+          <h3>Text Walkie-Talkie</h3>
+          <span class="card__tag">Comms</span>
+        </div>
+        <p>Two ATmega32 boards trading text over UART via Bluetooth. A button matrix acts as a keyboard;
+          messages arrive live on an LCD at the receiving end.</p>
+        <ul class="pins">
+          <li>ATmega32</li><li>Bluetooth (HC-05)</li><li>Push buttons</li><li>LCD</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="card__head">
+          <h3>Variable Power Supply</h3>
+          <span class="card__tag">Analog</span>
+        </div>
+        <p>A 1.2V–30V variable DC supply used to test five-plus other embedded circuits, with full marks
+          for accuracy in voltage regulation, PCB design, and Proteus simulation.</p>
+        <ul class="pins">
+          <li>LM317T</li><li>Bridge rectifier</li><li>Transformer</li><li>Potentiometer</li><li>Fuse</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="card__head">
+          <h3>Logic Counter Circuit</h3>
+          <span class="card__tag">Digital</span>
+        </div>
+        <p>A two-digit 0–99 counter driven entirely by discrete logic — no microcontroller — with a
+          reset line and dual seven-segment output.</p>
+        <ul class="pins">
+          <li>555 Timer</li><li>4026 counters</li><li>7-segment ×2</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="card__head">
+          <h3>Scytale Cipher Tool</h3>
+          <span class="card__tag">Software</span>
+        </div>
+        <p>A browser-based Scytale encryption tool with four modes for encrypting and decrypting text
+          and files, plus a downloadable Python automation script.</p>
+        <ul class="pins">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- SKILLS — grouped as a legend, not a wall of tags -->
+  <section id="skills" class="section reveal">
+    <div class="section__head">
+      <p class="eyebrow">Toolset</p>
+      <h2>Skills</h2>
+    </div>
+
+    <div class="legend">
+      <div class="legend__group">
+        <h3>Programming</h3>
+        <div class="chips">
+          <span>C</span><span>C++</span><span>Python</span><span>JavaScript</span><span>PHP</span><span>SQL</span><span>HTML5</span><span>CSS3</span>
+        </div>
+      </div>
+      <div class="legend__group">
+        <h3>Embedded systems</h3>
+        <div class="chips">
+          <span>AVR / ATmega32</span><span>Renesas RL78</span><span>Proteus</span><span>PCB design</span>
+        </div>
+      </div>
+      <div class="legend__group">
+        <h3>Peripherals</h3>
+        <div class="chips">
+          <span>GPIO</span><span>External interrupts</span><span>Timers</span><span>ADC</span><span>PWM</span>
+        </div>
+      </div>
+      <div class="legend__group">
+        <h3>Protocols</h3>
+        <div class="chips">
+          <span>UART</span><span>USART</span><span>SPI</span><span>I2C</span>
+        </div>
+      </div>
+      <div class="legend__group">
+        <h3>Wireless &amp; sensors</h3>
+        <div class="chips">
+          <span>ESP8266 Wi-Fi</span><span>HC-05/06 Bluetooth</span><span>GPS</span><span>Ultrasonic</span><span>IR</span><span>LM35</span><span>LDR</span>
+        </div>
+      </div>
+      <div class="legend__group">
+        <h3>Web &amp; digital design</h3>
+        <div class="chips">
+          <span>Full-stack (PHP/MySQL)</span><span>Responsive design</span><span>RTL design (Vivado)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" class="section reveal">
+    <div class="section__head">
+      <p class="eyebrow">Verified</p>
+      <h2>Certifications &amp; Awards</h2>
+    </div>
+
+    <ul class="records">
+      <li><span class="records__name">1st Place, AVR · 2nd Place, C Programming — Telecom Egypt</span><span class="records__date">Sep 2024</span></li>
+      <li><span class="records__name">R&amp;D Internship — ELARABY Group</span><span class="records__date">Aug 2025</span></li>
+      <li><span class="records__name">NTI · Internet of Things Applications — 120 hrs, 91.5%</span><span class="records__date">Jul 2025</span></li>
+      <li><span class="records__name">Mahara-Tech · IoT with MasterOfThings Platform</span><span class="records__date">Jul 2025</span></li>
+      <li><span class="records__name">Telecom Egypt · Embedded Systems Diploma</span><span class="records__date">Jul – Sep 2024</span></li>
+      <li><span class="records__name">Mahara-Tech · Introduction to IoT</span><span class="records__date">Sep 2024</span></li>
+      <li><span class="records__name">HackerRank · 4-Star C Programming Badge</span><span class="records__date">Aug 2024</span></li>
+      <li><span class="records__name">IEEE BUSB Robotics (Arduino) &amp; Technical Support</span><span class="records__date">2023 – 2026</span></li>
+      <li><span class="records__name">FreeCodeCamp · Responsive Web Design</span><span class="records__date">Jun 2021</span></li>
+      <li><span class="records__name">One Million Arab Coders · Full-Stack Track</span><span class="records__date">Feb 2020</span></li>
+    </ul>
+
+    <div class="split">
+      <div class="split__col">
+        <h3>Education</h3>
+        <p class="split__title">Faculty of Engineering Shoubra, Benha University</p>
+        <p class="split__sub">Communication &amp; Computer Engineering Program · Sep 2022 – Expected 2027</p>
+        <p class="split__sub">GPA 3.62 · Ranked 3rd in program</p>
+      </div>
+      <div class="split__col">
+        <h3>Community &amp; leadership</h3>
+        <p class="split__sub">Cubs Leader, St. Paul Scouting Groups · Rover Leader, Shoubra Scouts</p>
+        <p class="split__sub">Member, World Organization of the Scout Movement (WOSM)</p>
+        <p class="split__sub">Member, Shoubra Racing Team (SRT)</p>
+        <p class="split__sub">Member, IEEE SSCS Alexandria University &amp; IEEE Benha University Student Branch</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section--contact reveal">
+    <div class="section__head">
+      <p class="eyebrow">Open to internships &amp; graduate roles</p>
+      <h2>Let's talk</h2>
+    </div>
+    <p class="contact__lede">The fastest way to reach me is email — I read every message myself and
+      usually reply within a day.</p>
+    <div class="hero__actions">
+      <a href="mailto:engjohnfms@gmail.com?subject=Let's%20talk" class="btn btn--primary">Send an email</a>
+      <a href="assets/John_Fawzy_CV.pdf" download="John_Fawzy_Massaoud_CV.pdf" class="btn btn--ghost">Download CV ↓</a>
+    </div>
+    <div class="contact__grid">
+      <a href="mailto:engjohnfms@gmail.com" class="contact__item"><span>Email</span>engjohnfms@gmail.com</a>
+      <a href="tel:+201275803190" class="contact__item"><span>Phone</span>+20 127 580 3190</a>
+      <a href="https://linkedin.com/in/johnfms" target="_blank" rel="noopener" class="contact__item"><span>LinkedIn</span>linkedin.com/in/johnfms</a>
+      <a href="https://github.com/johnfms" target="_blank" rel="noopener" class="contact__item"><span>GitHub</span>github.com/johnfms</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© 2026 John Fawzy Massaoud Said. Built with intent — every section earns its place.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
